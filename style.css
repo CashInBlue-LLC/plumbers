@@ -164,3 +164,5 @@ footer .end{margin-top:32px;padding-top:20px;border-top:1px solid #38588f;font-s
  .stack td:empty{display:none}
 }
 @media(prefers-reduced-motion:reduce){.drip{animation:none}#lvl{transition:none}}
+.terms.faq div{gap:0}
+.terms.faq details:first-child{margin-top:-16px}
