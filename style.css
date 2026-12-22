@@ -118,6 +118,11 @@ td a{font-weight:700}
 .save dt{color:var(--mute);font-size:15px}
 .save dd{font-weight:800;font-size:22px;line-height:1.25}
 
+.terms{display:grid}
+.terms>section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px 48px;padding:28px 0;border-top:2px solid var(--deep)}
+.terms h2{font-size:22px;line-height:1.25}
+.terms div{display:grid;gap:12px;max-width:68ch}
+
 /* Forms */
 form{background:#fff;color:var(--ink);border-radius:12px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
 label{display:grid;gap:5px;font-weight:600;font-size:16px}
@@ -139,7 +144,7 @@ footer .end{margin-top:32px;padding-top:20px;border-top:1px solid #38588f;font-s
 [hidden]{display:none!important}
 
 @media(max-width:860px){
- .two,.goal{grid-template-columns:minmax(0,1fr)}
+ .two,.goal,.terms>section{grid-template-columns:minmax(0,1fr)}
  .bun>a{grid-template-columns:minmax(0,1fr)}
  footer .cols4{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
